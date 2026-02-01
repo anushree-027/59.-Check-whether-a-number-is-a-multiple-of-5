@@ -1,0 +1,1 @@
+# 59.-Check-whether-a-number-is-a-multiple-of-5
